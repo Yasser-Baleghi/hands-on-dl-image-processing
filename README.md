@@ -57,20 +57,21 @@ The index notebook contains links to all chapters and serves as your central nav
 
 | Chapter | Title |
 | :---: | :--- |
-| 1 | Entering the Image Processing World Through Google Colab Gates |
+| 1 | Entering the Image Processing World Through Google Colab Gate |
 | 2 | Mathematical Foundations – Pixels, Histograms, and Intensity Transformations |
 | 3 | Spatial Filtering – The Mathematics of Neighbors |
 | 4 | Frequency Domain Processing – The Fourier Transform in Action |
 | 5 | Morphological Operations – Shape Processing Mathematics |
 | 6 | Image Segmentation – Classical Approaches |
+| 7 | eature Extraction and Representation for Classical Image Processing |
 
 ### Part II: Transition to Deep Learning
 
 | Chapter | Title |
 | :---: | :--- |
-| 7 | Neural Networks – The Building Blocks |
+
 | 8 | Convolutional Neural Networks – Theory and Implementation |
-| 9 | Transfer Learning – Leveraging Pre-Trained Models |
+| 9 | Transfer Learning and Autoencoders |
 
 ### Part III: Deep Learning for Core Image Processing Tasks
 
@@ -79,7 +80,7 @@ The index notebook contains links to all chapters and serves as your central nav
 | 10 | Image Denoising – From Classical to Deep Learning |
 | 11 | Image Enhancement – Super-Resolution and Low-Light Improvement |
 | 12 | Image Segmentation – Deep Learning Revolution |
-| 13 | Object Detection – The YOLO Era |
+| 13 | Object Detection – Object Detection – From R-CNN to YOLO |
 
 ### Part IV: Advanced and Modern Techniques
 
