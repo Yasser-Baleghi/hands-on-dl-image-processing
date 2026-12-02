@@ -1,4 +1,4 @@
-# Hands-on Deep Learning based Image Processing using Google Colab
+# Image Processing with Deep Learning: A Hands-on Colab Guide
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Yasser-Baleghi/hands-on-dl-image-processing/blob/master/index.ipynb)
 
@@ -6,7 +6,7 @@
 
 ## 📖 About This Book
 
-Welcome to the companion repository for **"Hands-on Deep Learning based Image Processing using Google Colab"** by **Yasser Baleghi**.
+Welcome to the companion repository for **"Image Processing with Deep Learning: A Hands-on Colab Guide"** by **Yasser Baleghi**.
 
 This book bridges the gap between **classical digital image processing**  and **modern deep learning approaches**, all within the accessible, free, and collaborative environment of **Google Colab**.
 
